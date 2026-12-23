@@ -14,6 +14,7 @@ class EmptyStateView extends StatelessWidget {
     this.onAction,
   });
 
+
   final IconData icon;
   final String title;
   final String subtitle;
